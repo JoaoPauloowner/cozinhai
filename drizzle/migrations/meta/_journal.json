@@ -1,5 +1,104 @@
 {
   "version": "7",
   "dialect": "postgresql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796413965780,
+      "tag": "0000_create_profiles_and_establishments",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796413978194,
+      "tag": "0001_create_members_and_roles",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796413994158,
+      "tag": "0002_secure_establishment_access",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796414011974,
+      "tag": "0003_create_digital_menu",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796414025663,
+      "tag": "0004_create_customers_and_conversations",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796414052934,
+      "tag": "0005_create_messages_and_integrations",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796414067783,
+      "tag": "0006_create_orders_and_queue",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1796414085200,
+      "tag": "0007_secure_orders_and_status_changes",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1796414134525,
+      "tag": "0008_seed_demo_establishments",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1796414148618,
+      "tag": "0009_seed_demo_pizzas",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1796414170091,
+      "tag": "0010_seed_demo_snacks",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1796414181063,
+      "tag": "0011_seed_demo_order",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1796414201780,
+      "tag": "0012_fix_establishment_creation",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1796414212913,
+      "tag": "0013_validate_establishment_name",
+      "breakpoints": true
+    }
+  ]
 }
